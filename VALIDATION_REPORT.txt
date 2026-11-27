@@ -1,0 +1,29 @@
+NLP Lab Practicals 1–10 — Validation Report
+=============================================
+
+All 10 notebooks pass nbformat validation.
+All Python code cells pass AST syntax parsing after excluding Jupyter %pip magic lines.
+All notebooks include the supplied student details on their opening page.
+
+Runtime smoke tests completed:
+- Practical 3: full notebook executed; all 19 regex validator test cases passed.
+- Practical 7: hand-written CFG returned two parses for the ambiguous sentence; hand-written PCFG returned a Viterbi parse.
+- Practical 9: synthetic N-gram tests passed for MLE, Laplace and Kneser–Ney; smoothed probabilities normalized and Kneser–Ney evaluation had no zero-probability tokens.
+- Practical 10: synthetic TF-IDF + LinearSVC pipeline trained and predicted successfully.
+- Practical 6: manually annotated entity character offsets were checked against the text.
+
+Not claimed as full end-to-end executed in this build environment:
+- Model/corpus-dependent cells requiring first-time NLTK corpus, spaCy model, Hugging Face, GloVe or TensorFlow downloads.
+- Full LSTM training and full Reuters cross-validation/grid search.
+
+Notebook inventory:
+- Practical_01_NLP_Environment.ipynb: 15 total cells, 9 code cells, 8,708 bytes
+- Practical_02_Text_Preprocessing.ipynb: 14 total cells, 7 code cells, 7,682 bytes
+- Practical_03_Regex_Extraction.ipynb: 20 total cells, 10 code cells, 9,246 bytes
+- Practical_04_BoW_Ngrams.ipynb: 21 total cells, 11 code cells, 11,373 bytes
+- Practical_05_Morphology_POS.ipynb: 18 total cells, 9 code cells, 8,951 bytes
+- Practical_06_NER_Spacy.ipynb: 12 total cells, 6 code cells, 7,988 bytes
+- Practical_07_Parsing_CFG_PCFG.ipynb: 14 total cells, 7 code cells, 8,228 bytes
+- Practical_08_Semantic_Similarity.ipynb: 22 total cells, 11 code cells, 15,101 bytes
+- Practical_09_Ngram_LSTM_Language_Model.ipynb: 21 total cells, 11 code cells, 20,636 bytes
+- Practical_10_Reuters_Text_Classification.ipynb: 22 total cells, 11 code cells, 15,129 bytes

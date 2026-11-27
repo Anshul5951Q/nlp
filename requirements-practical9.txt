@@ -1,0 +1,2 @@
+# Install separately for Practical 9's LSTM section.
+tensorflow

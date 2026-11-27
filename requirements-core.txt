@@ -1,0 +1,10 @@
+nltk
+spacy
+gensim>=4.4.0
+transformers
+torch
+pandas
+numpy
+scikit-learn
+matplotlib
+scipy
