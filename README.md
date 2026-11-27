@@ -45,3 +45,17 @@ Use a working internet connection for first-time model and corpus downloads. Run
 ## Validation performed
 
 The notebook files are generated with valid Jupyter metadata and their Python code cells are syntax-checked. Pure/local logic is smoke-tested separately. Large external model downloads and full corpus training are not claimed as completed in this build environment; they run on the user's machine when the relevant resources are downloaded.
+
+
+1. Install and configure a Python-based NLP development environment using NLTK, SpaCy, Gensim, and Hugging Face Transformers. Verify the installation by executing sample NLP tasks and generating basic outputs.
+2 Given a collection of raw text documents, develop a preprocessing pipeline that performs tokenization, stop-word removal, normalization, stemming, and lemmatization to prepare the data for NLP applications.
+3 Design a text-processing system using Regular Expressions (Regex) to identify, extract, and validate patterns such as email addresses, URLs, phone numbers, dates, and hashtags from textual data.
+4 Construct Bag-of-Words (BoW) and N-Gram models from a corpus of documents and analyze the frequency distribution of words and phrases for text representation.
+5 Implement a Morphological Analysis and Part-of-Speech (POS) Tagging system to identify grammatical structures and linguistic properties of words within sentences.
+6 Build a Named Entity Recognition (NER) application using SpaCy to automatically identify and classify entities such as persons, organizations, locations, dates, and monetary values from text.
+7 Design a syntactic analysis system that performs constituency parsing and dependency parsing to discover grammatical relationships among words in complex sentences.
+8 Develop a semantic similarity analysis tool using WordNet and pre-trained word embeddings to measure semantic relationships between words, phrases, and documents.
+9 Design and evaluate language models using N-Gram techniques and Neural Language Models to predict the next word in a sequence and assess language generation capabilities.
+10 Develop a text classification system using Machine Learning algorithms such as Naïve Bayes, SVM, or Logistic Regression to automatically categorize documents into predefined classes.
+11 Create a sentiment analysis application that classifies customer reviews or social media posts into positive, negative, or neutral sentiments using NLP and machine learning techniques.
+12 Develop a Machine Translation system using pre-trained transformer architectures to translate text between two languages and evaluate translation quality. 
